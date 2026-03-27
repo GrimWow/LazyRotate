@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: LazyRotate
+## Notes: Detects active ammunition debuff and casts the correct shot.
+## Author: GrimVenom
+## Version: 1.2
+
+LazyRotate.lua
